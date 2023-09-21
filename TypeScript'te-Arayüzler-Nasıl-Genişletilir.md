@@ -18,3 +18,7 @@ IDrawers arayüzü, bir çekmece (drawer) bileşeninin özelliklerini tanımlar.
 IAppLeftDrawerNavigation Arayüzü:
 
 Bu arayüz, sol çekmeceyi temsil eden bir bileşenin özelliklerini tanımlar. Sol çekmece, genellikle gezinme menüsünü içerir (bu nedenle INavigations arayüzünü uygular) ve açma/durma durumunu yönetir (bu nedenle IDrawers arayüzünü uygular).
+
+Bu açıklamalar, her bir arayüzün neyi temsil ettiğini ve nasıl birbirleriyle ilişkilendirildiğini açıklar. Ayrıca, daha fazla bilgi için TypeScript belgesini incelemeyi önerdiğiniz referans linki de verilmiştir:
+
+[TypeScript Handbook - Extending Types](https://www.typescriptlang.org/docs/handbook/2/objects.html?#extending-types)
