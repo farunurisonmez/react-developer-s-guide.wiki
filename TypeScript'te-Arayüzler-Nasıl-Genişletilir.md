@@ -7,6 +7,16 @@ flowchart TD
     INavigations --> IAppLeftDrawerNavigation
 ```
 
+```mermaid
+flowchart TD
+    INavigations --> IDrawers
+    IDrawers --> IAppLeftDrawerNavigation
+    INavigations --> IAppLeftDrawerNavigation
+    IDrawers --> IOtsBottomDrawerNavigationInterface
+    IDrawers --> IOtsLeftDrawerNavigationInterface
+```
+
+
 INavigations Arayüzü:
 
 Bu arayüz, gezinme ile ilgili temel özellikleri tanımlar. Bu özellikleri uygulayan sınıflar, temel gezinme davranışını sağlar.
